@@ -35,8 +35,6 @@ Nel tempo libero costruisco progetti per capire meglio la finanza: li ideo e li 
 **[Atlante della moneta](https://simobalbi.github.io/atlante-della-moneta/)** — il sistema finanziario spiegato
 <br/><sub>Un atlante interattivo con oltre 1.400 schede su moneta, banche, banche centrali, mercati, debito pubblico e pensioni, ognuna con le fonti.</sub>
 
-**[NEXUS Flow](https://github.com/simobalbi/nexus-flow)** — ricerca sui minimi di mercato
-<br/><sub>Test di segnali su circa 500 titoli americani, con verifiche su periodi separati per distinguere i risultati veri da quelli casuali.</sub>
 
 <br/>
 
