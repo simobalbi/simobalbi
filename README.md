@@ -29,12 +29,14 @@ Nel tempo libero costruisco progetti per capire meglio la finanza: li ideo e li 
 
 ### Progetti
 
-**[NEXUS](https://github.com/simobalbi/nexus)** — analisi di titoli e portafogli
-<br/><sub>Valutazione dei titoli con il metodo dei flussi di cassa scontati, indicatori di bilancio, rischio di portafoglio e report di ricerca in PDF.</sub>
+**[NEXUS](https://github.com/simobalbi/NEXUS)** — piattaforma di analisi di titoli e portafogli
+<br/><sub>Valutazione DCF con simulazione Monte Carlo e reverse DCF, superficie di volatilità implicita dalle opzioni, coni di probabilità calibrati, VaR e stress test, portafoglio reale con XIRR e frontiera efficiente, report di ricerca in PDF. Ogni metrica ha la sua formula e la sua spiegazione.</sub>
+
+**NEXUS Flow** — una ricerca con risultato negativo, documentata
+<br/><sub>Ho cercato vantaggi statistici vicino ai minimi di mercato con sei fasi di test fuori campione, correzione per test multipli, fattori di Fama-French e Sharpe deflazionato. Conclusione: nessun vantaggio dimostrato, solo strumenti di rischio calibrati. I segnali giornalieri sono pubblicati in un <a href="https://github.com/simobalbi/nexus-flow-registro">registro verificabile</a>.</sub>
 
 **[Atlante della moneta](https://simobalbi.github.io/atlante-della-moneta/)** — il sistema finanziario spiegato
 <br/><sub>Un atlante interattivo con oltre 1.400 schede su moneta, banche, banche centrali, mercati, debito pubblico e pensioni, ognuna con le fonti.</sub>
-
 
 <br/>
 
